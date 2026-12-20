@@ -1,0 +1,32 @@
+{
+  "name": "js-playground",
+  "version": "0.0.1",
+  "description": "Re-learn JS",
+  "homepage": "https://github.com/spkarve/js-playground#readme",
+  "bugs": {
+    "url": "https://github.com/spkarve/js-playground/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/spkarve/js-playground.git"
+  },
+  "license": "ISC",
+  "author": "sameer@karve.com",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "eslint": "^10.17.0",
+    "next": "^16.5.3",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
